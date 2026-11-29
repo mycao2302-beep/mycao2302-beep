@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Thay bằng ảnh avatar/banner của bạn -->
-<img src="https://github.com/mycao2302-beep.png" width="140" style="border-radius:50%"/>
-
 # My Cao
 
 ### `Data Analyst | Statistical Data Science`

@@ -6,7 +6,7 @@
 
 *From marketplace operations to data-driven decisions. Turning messy data into clear recommendations.*
 
-![Location](San Francisco)
+![Location](https://img.shields.io/badge/Location-San%20Francisco%2C%20CA-1abc9c?style=flat-square&logo=googlemaps&logoColor=white)
 
 [![Email](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:my.cao2302@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/my-cao-2009471b8/)
